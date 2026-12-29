@@ -1,0 +1,149 @@
+
+body {
+	background: linear-gradient(to top, black, #333333);
+    min-height: 100vh; /* makes the gradient cover the whole screen */
+	margin: 0;
+}
+
+.logo img { 
+	width: 110px; 
+	height: auto; 
+	float: margin-left;
+	margin-left: 15px;
+}
+.navigation {
+	width: 100vw;
+	height: 100px;
+	background: black;
+	position: fixed; /* Here, we use fixed positioning so that our nav bar always stays on top of the page */
+	z-index: 1; /* having a z-index larger than 0 ensures that our nav bar is on top of other content on the page */
+	background-color: black;
+	top: 0;
+	left: 0;
+	display: flex;
+	align-items: center;
+
+}
+ul {
+	list-style: none; /* this removes bullet points on our "list" */
+	display: flex;              
+    flex-direction: row-reverse;
+	margin-right: 40px;
+	font-size: 1.3em;
+	margin-left: 700px;
+	font-family: petrona;
+}
+
+li {
+	margin-left: 22px; /* gives 20px of spacing between each text link */
+}
+
+a {
+	color: white;
+	text-decoration: none; /* removes the underline and blue color of our text links */
+	hover: gold;
+}
+a:hover {
+	color: gold;
+}
+.frame img {   /* frame for hannah photo*/
+    width: 100%;
+    height: auto;
+    margin-top: 10px; 
+}
+.frame-text {
+    position: absolute; 
+    top: 120px;
+    left: 20px;
+    color: white;
+    background: rgba(255, 255, 255, 0.1); /* see-through box */
+    border-radius: 12px;
+}
+
+h1 {
+    font-size: 4em;
+    margin: 10px 20px;
+    font-family: petrona;
+}
+
+p {
+    color: gold;
+    font-size: 1.3em;
+    margin: 10px 20px;
+    font-family: petrona;
+}
+.about {
+    display: flex;          /* text and photo side by side */
+    align-items: center;
+    padding: 60px;
+}
+
+.about-text {
+    width: 45%;
+    margin-right: 10%;
+}
+
+.about img {
+    width: 45%;
+    border-radius: 12px;    
+}
+
+.about h1 {
+    font-size: 2.5em;
+    color: white;
+    margin: 10px 0;
+}
+
+.about p {
+    font-size: 1em;
+    color: white;
+    margin: 0 0 20px 0;
+}
+
+.about .label {
+    color: gold;
+    font-weight: bold;
+}
+
+.pillbutton {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 16px;
+    border: 1px solid gold;
+    border-radius: 30px;    
+    color: gold;
+}
+
+.footer {
+	background-color: black;
+	width: 100%;
+	color: white;
+
+}
+.email-box {
+	width: 250px;
+	height: 20px;
+	background: rgba(25, 25, 25, 1);
+	border-radius: 14px;
+	border: 1px solid;
+	padding: 16px;
+}
+.join-button {
+	background: rgba(255, 185, 0, 1);
+	color: black;
+	width: 45px;
+	border-radius: 30px;
+	padding: 16px;
+	text-align: center;
+	font-family: petrona;
+	font-weight: bold;
+	font-size: 1.5em;
+
+}
+.signupdude {
+	display: flex;
+	align: center;
+	gap: 20px;
+	padding-bottom: 30px;
+	padding-left: 800px;
+}
